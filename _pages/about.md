@@ -28,9 +28,26 @@ My research interest includes multimodal understanding, multimodal representatio
 
 
 # 🔥 News
-- *2025.11*: &nbsp;🎉🎉 One paper was accepted by AAAI 2026.
+- *2026.12*: &nbsp;🎉🎉🎉 One paper was accepted by AAAI 2027.
+- *2025.11*: &nbsp;🎉🎉🎉 One paper was accepted by AAAI 2026.
 
 # 📝 Publications 
+
+<div class='paper-box'>
+<div class='paper-box-image'>
+<div>
+<div class="badge">AAAI 2027</div>
+<img src='images/vgd.png' alt="sym" width="100%">
+</div>
+</div>
+
+<div class='paper-box-text' markdown="1">
+[Hallucinations Leave a Grounding Signature:Verifier-Guided Decoding for Selective Object Correction](https://www.arxiv.org/abs/2607.27823)
+
+<br>
+Lei Yang*, **Xinze Liu* **, Dayan Wu, Ding Wang, Hengjie Zhu, Zihao Zhang, Tianzhu Hu, Hanqi Wu, Peng Fu, Zheng Lin
+</div>
+</div>
 
 <div class='paper-box'>
 <div class='paper-box-image'>
