@@ -45,7 +45,7 @@ My research interest includes multimodal understanding, multimodal representatio
 [Hallucinations Leave a Grounding Signature:Verifier-Guided Decoding for Selective Object Correction](https://www.arxiv.org/abs/2607.27823)
 
 <br>
-Lei Yang*, **Xinze Liu* **, Dayan Wu, Ding Wang, Hengjie Zhu, Zihao Zhang, Tianzhu Hu, Hanqi Wu, Peng Fu, Zheng Lin
+Lei Yang\*, **Xinze Liu\***, Dayan Wu, Ding Wang, Hengjie Zhu, Zihao Zhang, Tianzhu Hu, Hanqi Wu, Peng Fu, Zheng Lin
 </div>
 </div>
 
@@ -85,7 +85,7 @@ Lei Yang*, **Xinze Liu* **, Dayan Wu, Ding Wang, Hengjie Zhu, Zihao Zhang, Tianz
 <!-- - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020** -->
 
 # 🎖 Honors and Awards
-
+Huawei Cyber Security Master's Scholarship, University of Chinese Academy of Sciences, 2026. (中国科学院大学华为网安硕士奖学金，全所4名硕士获得)
 
 # 💻 Internships
 <!-- - *2019.05 - 2020.02*, [Lorem](https://github.com/), China. -->
