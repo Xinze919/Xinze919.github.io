@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a 2025 M.S. student at the Institute of Information Engineering, Chinese Academy of Sciences, and the School of Cyberspace Security, University of Chinese Academy of Sciences, advised by Prof. Dayan Wu. 
+I am a 2025 Ph.D. student at the Institute of Information Engineering, Chinese Academy of Sciences, and the School of Cyberspace Security, University of Chinese Academy of Sciences, advised by Prof. Dayan Wu. 
 
 I am the first/co-first author of 4 papers, including 2 CCF-A conference papers.
 
